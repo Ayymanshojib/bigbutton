@@ -1,0 +1,48 @@
+name: easydial
+description: "Big Button Dialer for elderly users"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  # Phone calling functionality
+  url_launcher: ^6.2.6
+  # Local storage
+  shared_preferences: ^2.2.3
+  # Vibration feedback
+  vibration: ^3.1.5
+  # Text to speech
+  flutter_tts: ^3.8.5
+  # Contact picker - using alternative approach for null safety
+  # contact_picker: ^0.0.2
+  # Permission handling
+  permission_handler: ^11.3.1
+  # Audio for button sounds
+  audioplayers: ^5.2.1
+  # State management
+  provider: ^6.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/sounds/
+    - assets/images/
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/dillerlogo.png"
+  adaptive_icon_background: "#FFFFFF"
+  adaptive_icon_foreground: "assets/images/dillerlogo.png"
+
